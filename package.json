@@ -1,0 +1,41 @@
+{
+  "name": "@pathway-group/api",
+  "version": "0.0.0",
+  "description": "@documenso/ap",
+  "homepage": "https://github.com/PathwayGroup/documenso-api#readme",
+  "bugs": {
+    "url": "https://github.com/PathwayGroup/documenso-api/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/PathwayGroup/documenso-api.git"
+  },
+  "license": "MIT",
+  "author": "dExiT",
+  "type": "commonjs",
+  "main": "./index.ts",
+  "types": "./index.ts",
+  "files": [
+    "index.ts",
+    "next.ts",
+    "v1/"
+  ],
+  "scripts": {
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "clean": "rimraf node_modules"
+  },
+  "dependencies": {
+    "@pathway-group/lib": "*",
+    "@pathway-group/prisma": "*",
+    "@ts-rest/core": "^3.30.5",
+    "@ts-rest/open-api": "^3.33.0",
+    "@ts-rest/serverless": "^3.30.5",
+    "@types/swagger-ui-react": "^5.18.0",
+    "luxon": "^3.4.0",
+    "superjson": "^1.13.1",
+    "swagger-ui-react": "^5.21.0",
+    "ts-pattern": "^5.0.5",
+    "zod": "3.24.1"
+  }
+}
